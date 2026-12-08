@@ -35,6 +35,11 @@ Analysis 1 contains the network-wide anlayses. Anslysis 2 contains the modularit
 | `figures/analysis1/` | Analysis 1 Results | 
 | `figures/analysis3/` | Analysis 2 Results |
 
+all raw data is in `/data`
+all code is in `/code`, archived analyses are in `/code/archived_code`
+inputs generated from the data prepocessing are in `/code/inputs`
+all outputs are in `/figures`
+
 ## Installation
 
 ```bash
