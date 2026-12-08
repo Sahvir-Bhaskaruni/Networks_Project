@@ -1,7 +1,7 @@
 # Mapping Gene-Regulatory Network Influence on Neural Network Connectivity
 
-The repository contains code accompanying the following paper: Bhaskaurni, Kondapani, Hunter, Mapping Gene-Regulatory Network Influence on Neural Network Connectivity in C.
-elegans (2026).
+The repository contains code accompanying the following paper: Bhaskaurni, Kondapani, Hunter, Mapping Gene-Regulatory Network Influence on Neural Network Connectivity in _C.
+elegans_ (2026).
 
 If you use this repository in any fashion in your own work, please cite our work according to the `CITATION.cff`.
 
@@ -17,7 +17,11 @@ If you use this repository in any fashion in your own work, please cite our work
 
 # Getting started
 
-The following code contains the raw data and analysis steps done to generate the figures used in the paper below. 
+The following code contains the raw data and analysis steps done to generate the figures used in the paper below. The preprocessing file needs to be run before analysis 1 or 2. 
+
+The preprocessing file creates the networks that are analyzed in the other files. 
+
+Analysis 1 contains the network-wide anlayses. Anslysis 2 contains the modularity analyses. 
 
 ## Repository layout
 
@@ -36,10 +40,11 @@ The following code contains the raw data and analysis steps done to generate the
 ```bash
 pip install -r requirements.txt
 ```
-
-# Other information
-
 ## Authors
+
+- Sahvir Bhaskaruni
+- Kiran Kondapani
+- Michael Hunter
 
 ## License
 
